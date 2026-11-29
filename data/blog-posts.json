@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-coding-agents-2026-practical-guide",
+      "title": "AI Coding Agents in 2026: A Developer's Guide to Delegating Real Work",
+      "slug": "ai-coding-agents-2026-practical-guide",
+      "file": "developer/2026-11-29-ai-coding-agents-2026-practical-guide.md",
+      "date": "2026-11-29",
+      "excerpt": "Learn how to adopt AI coding agents in 2026: pick the right tool, set guardrails, evaluate output, and keep a human in the loop.",
+      "content": "blog.html?post=ai-coding-agents-2026-practical-guide",
+      "readTime": "9 min read",
+      "tags": [
+        "ai-coding-agents",
+        "ai-assisted-development",
+        "developer-tools",
+        "agentic-workflows",
+        "code-quality",
+        "human-in-the-loop"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2416
+    },
+    {
       "id": "humanoid-robots-2026-embodied-ai-guide",
       "title": "Humanoid Robots in 2026: A Practical Guide to Embodied AI and General-Purpose Automation",
       "slug": "humanoid-robots-2026-embodied-ai-guide",
@@ -3693,6 +3716,12 @@
   ],
   "categories": [],
   "tags": [
+    "ai-coding-agents",
+    "ai-assisted-development",
+    "developer-tools",
+    "agentic-workflows",
+    "code-quality",
+    "human-in-the-loop",
     "humanoid-robots",
     "embodied-ai",
     "robotics",
@@ -3777,8 +3806,6 @@
     "ai-code-review",
     "llm",
     "pull-requests",
-    "developer-tools",
-    "code-quality",
     "digital-twins",
     "iot",
     "simulation",
@@ -4234,15 +4261,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 164,
-    "publishedPosts": 164,
+    "totalPosts": 165,
+    "publishedPosts": 165,
     "draftPosts": 0,
-    "featuredPosts": 164,
+    "featuredPosts": 165,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 539
+    "tagsCount": 543
   },
   "settings": {
     "postsPerPage": 12,
@@ -4253,5 +4280,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-11-28T10:02:25.084Z"
+  "generatedAt": "2026-11-29T10:02:17.163Z"
 }
