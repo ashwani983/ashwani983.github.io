@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "eu-ai-act-compliance-testing",
+      "title": "Testing AI Systems for EU AI Act Compliance in 2026: A Practical Guide for Testers",
+      "slug": "eu-ai-act-compliance-testing",
+      "file": "tester/2026-11-30-eu-ai-act-compliance-testing.md",
+      "date": "2026-11-30",
+      "excerpt": "Learn how to test AI systems for EU AI Act compliance in 2026. A practical guide covering risk assessments, conformity testing, documentation, and more.",
+      "content": "blog.html?post=eu-ai-act-compliance-testing",
+      "readTime": "11 min read",
+      "tags": [
+        "eu-ai-act",
+        "ai-compliance",
+        "regulatory-testing",
+        "qa",
+        "ai-testing",
+        "conformity-assessment"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2889
+    },
+    {
       "id": "ai-coding-agents-2026-practical-guide",
       "title": "AI Coding Agents in 2026: A Developer's Guide to Delegating Real Work",
       "slug": "ai-coding-agents-2026-practical-guide",
@@ -3716,6 +3739,12 @@
   ],
   "categories": [],
   "tags": [
+    "eu-ai-act",
+    "ai-compliance",
+    "regulatory-testing",
+    "qa",
+    "ai-testing",
+    "conformity-assessment",
     "ai-coding-agents",
     "ai-assisted-development",
     "developer-tools",
@@ -3734,10 +3763,8 @@
     "self-healing",
     "sre",
     "performance-testing",
-    "ai-testing",
     "llm-latency",
     "load-testing",
-    "qa",
     "cost-testing",
     "llm-security",
     "prompt-injection",
@@ -3852,7 +3879,6 @@
     "backend",
     "ai-governance",
     "responsible-ai",
-    "eu-ai-act",
     "risk-management",
     "model-risk",
     "platform-engineering",
@@ -4261,15 +4287,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 165,
-    "publishedPosts": 165,
+    "totalPosts": 166,
+    "publishedPosts": 166,
     "draftPosts": 0,
-    "featuredPosts": 165,
+    "featuredPosts": 166,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 543
+    "tagsCount": 546
   },
   "settings": {
     "postsPerPage": 12,
@@ -4280,5 +4306,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-11-29T10:02:17.163Z"
+  "generatedAt": "2026-11-30T10:02:15.970Z"
 }
