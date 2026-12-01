@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ebpf-devops-guide-2026",
+      "title": "eBPF in 2026: A Practical Guide to Kernel-Level Observability, Security, and Performance",
+      "slug": "ebpf-devops-guide-2026",
+      "file": "devops/2026-12-01-ebpf-devops-guide-2026.md",
+      "date": "2026-12-01",
+      "excerpt": "Learn how eBPF reshapes DevOps in 2026: kernel-level observability, zero-overhead security, and performance engineering with Cilium, Falco, and more.",
+      "content": "blog.html?post=ebpf-devops-guide-2026",
+      "readTime": "10 min read",
+      "tags": [
+        "ebpf",
+        "observability",
+        "devsecops",
+        "kubernetes",
+        "cilium",
+        "performance-engineering"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2491
+    },
+    {
       "id": "eu-ai-act-compliance-testing",
       "title": "Testing AI Systems for EU AI Act Compliance in 2026: A Practical Guide for Testers",
       "slug": "eu-ai-act-compliance-testing",
@@ -3739,6 +3762,12 @@
   ],
   "categories": [],
   "tags": [
+    "ebpf",
+    "observability",
+    "devsecops",
+    "kubernetes",
+    "cilium",
+    "performance-engineering",
     "eu-ai-act",
     "ai-compliance",
     "regulatory-testing",
@@ -3779,7 +3808,6 @@
     "spiking-neural-networks",
     "ephemeral-environments",
     "preview-environments",
-    "kubernetes",
     "ci-cd",
     "developer-experience",
     "mutation-testing",
@@ -3801,7 +3829,6 @@
     "supply-chain-security",
     "slsa",
     "sbom",
-    "devsecops",
     "attestation",
     "agent-testing",
     "llm-testing",
@@ -3866,7 +3893,6 @@
     "energy-efficiency",
     "cloud-computing",
     "esg",
-    "observability",
     "opentelemetry",
     "telemetry",
     "monitoring",
@@ -4287,15 +4313,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 166,
-    "publishedPosts": 166,
+    "totalPosts": 167,
+    "publishedPosts": 167,
     "draftPosts": 0,
-    "featuredPosts": 166,
+    "featuredPosts": 167,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 546
+    "tagsCount": 549
   },
   "settings": {
     "postsPerPage": 12,
@@ -4306,5 +4332,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-11-30T10:02:15.970Z"
+  "generatedAt": "2026-12-01T10:02:23.091Z"
 }
