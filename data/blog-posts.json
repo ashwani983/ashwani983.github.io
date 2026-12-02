@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "brain-computer-interfaces-2026-guide",
+      "title": "Brain-Computer Interfaces in 2026: A Practical Guide to Neural Communication",
+      "slug": "brain-computer-interfaces-2026-guide",
+      "file": "others/2026-12-02-brain-computer-interfaces-2026-guide.md",
+      "date": "2026-12-02",
+      "excerpt": "Explore brain-computer interfaces in 2026 — from invasive implants to consumer EEG headsets, applications, challenges, and the ethics shaping neural technology.",
+      "content": "blog.html?post=brain-computer-interfaces-2026-guide",
+      "readTime": "9 min read",
+      "tags": [
+        "brain-computer-interfaces",
+        "bci",
+        "neurotechnology",
+        "neural-implants",
+        "eeg",
+        "neuroethics"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2403
+    },
+    {
       "id": "ebpf-devops-guide-2026",
       "title": "eBPF in 2026: A Practical Guide to Kernel-Level Observability, Security, and Performance",
       "slug": "ebpf-devops-guide-2026",
@@ -3762,6 +3785,12 @@
   ],
   "categories": [],
   "tags": [
+    "brain-computer-interfaces",
+    "bci",
+    "neurotechnology",
+    "neural-implants",
+    "eeg",
+    "neuroethics",
     "ebpf",
     "observability",
     "devsecops",
@@ -4313,15 +4342,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 167,
-    "publishedPosts": 167,
+    "totalPosts": 168,
+    "publishedPosts": 168,
     "draftPosts": 0,
-    "featuredPosts": 167,
+    "featuredPosts": 168,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 549
+    "tagsCount": 555
   },
   "settings": {
     "postsPerPage": 12,
@@ -4332,5 +4361,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-01T10:02:23.091Z"
+  "generatedAt": "2026-12-02T10:02:15.461Z"
 }
