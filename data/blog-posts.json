@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "developer-productivity-metrics-ai-era",
+      "title": "Measuring Developer Productivity in 2026: Metrics That Matter in the AI Era",
+      "slug": "developer-productivity-metrics-ai-era",
+      "file": "developer/2026-12-03-developer-productivity-metrics-ai-era.md",
+      "date": "2026-12-03",
+      "excerpt": "Learn how to measure developer productivity in 2026 with DORA metrics, the SPACE framework, and AI-era KPIs. Avoid vanity metrics and build a metrics program that works.",
+      "content": "blog.html?post=developer-productivity-metrics-ai-era",
+      "readTime": "12 min read",
+      "tags": [
+        "developer-productivity",
+        "dora-metrics",
+        "space-framework",
+        "ai-assisted-development",
+        "engineering-metrics",
+        "developer-experience"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 3105
+    },
+    {
       "id": "brain-computer-interfaces-2026-guide",
       "title": "Brain-Computer Interfaces in 2026: A Practical Guide to Neural Communication",
       "slug": "brain-computer-interfaces-2026-guide",
@@ -3785,6 +3808,12 @@
   ],
   "categories": [],
   "tags": [
+    "developer-productivity",
+    "dora-metrics",
+    "space-framework",
+    "ai-assisted-development",
+    "engineering-metrics",
+    "developer-experience",
     "brain-computer-interfaces",
     "bci",
     "neurotechnology",
@@ -3804,7 +3833,6 @@
     "ai-testing",
     "conformity-assessment",
     "ai-coding-agents",
-    "ai-assisted-development",
     "developer-tools",
     "agentic-workflows",
     "code-quality",
@@ -3838,7 +3866,6 @@
     "ephemeral-environments",
     "preview-environments",
     "ci-cd",
-    "developer-experience",
     "mutation-testing",
     "test-quality",
     "test-automation",
@@ -4342,15 +4369,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 168,
-    "publishedPosts": 168,
+    "totalPosts": 169,
+    "publishedPosts": 169,
     "draftPosts": 0,
-    "featuredPosts": 168,
+    "featuredPosts": 169,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 555
+    "tagsCount": 559
   },
   "settings": {
     "postsPerPage": 12,
@@ -4361,5 +4388,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-02T10:02:15.461Z"
+  "generatedAt": "2026-12-03T10:02:03.562Z"
 }
