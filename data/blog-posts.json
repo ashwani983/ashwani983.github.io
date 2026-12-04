@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-guided-fuzzing-2026",
+      "title": "AI-Guided Fuzzing in 2026: A Practical Guide for Testers",
+      "slug": "ai-guided-fuzzing-2026",
+      "file": "tester/2026-12-04-ai-guided-fuzzing-2026.md",
+      "date": "2026-12-04",
+      "excerpt": "Learn how AI-guided fuzzing works in 2026: how LLMs generate smarter test inputs, find bugs faster, and help testers secure their software.",
+      "content": "blog.html?post=ai-guided-fuzzing-2026",
+      "readTime": "9 min read",
+      "tags": [
+        "fuzzing",
+        "ai-testing",
+        "security-testing",
+        "qa",
+        "llm",
+        "vulnerability-discovery"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2184
+    },
+    {
       "id": "developer-productivity-metrics-ai-era",
       "title": "Measuring Developer Productivity in 2026: Metrics That Matter in the AI Era",
       "slug": "developer-productivity-metrics-ai-era",
@@ -3808,6 +3831,12 @@
   ],
   "categories": [],
   "tags": [
+    "fuzzing",
+    "ai-testing",
+    "security-testing",
+    "qa",
+    "llm",
+    "vulnerability-discovery",
     "developer-productivity",
     "dora-metrics",
     "space-framework",
@@ -3829,8 +3858,6 @@
     "eu-ai-act",
     "ai-compliance",
     "regulatory-testing",
-    "qa",
-    "ai-testing",
     "conformity-assessment",
     "ai-coding-agents",
     "developer-tools",
@@ -3914,7 +3941,6 @@
     "screenshot-testing",
     "frontend-testing",
     "ai-code-review",
-    "llm",
     "pull-requests",
     "digital-twins",
     "iot",
@@ -4369,15 +4395,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 169,
-    "publishedPosts": 169,
+    "totalPosts": 170,
+    "publishedPosts": 170,
     "draftPosts": 0,
-    "featuredPosts": 169,
+    "featuredPosts": 170,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 559
+    "tagsCount": 562
   },
   "settings": {
     "postsPerPage": 12,
@@ -4388,5 +4414,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-03T10:02:03.562Z"
+  "generatedAt": "2026-12-04T10:02:22.711Z"
 }
