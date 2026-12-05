@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "gpu-infrastructure-ai-workloads-2026",
+      "title": "GPU Infrastructure for AI Workloads in 2026: Scheduling, Scaling, and Cost Control",
+      "slug": "gpu-infrastructure-ai-workloads-2026",
+      "file": "devops/2026-12-05-gpu-infrastructure-ai-workloads-2026.md",
+      "date": "2026-12-05",
+      "excerpt": "Learn to schedule, share, autoscale, and optimize GPU infrastructure for AI workloads in 2026, from Kubernetes device plugins to cost control.",
+      "content": "blog.html?post=gpu-infrastructure-ai-workloads-2026",
+      "readTime": "7 min read",
+      "tags": [
+        "gpu-infrastructure",
+        "kubernetes",
+        "ai-workloads",
+        "autoscaling",
+        "cost-optimization",
+        "mlops"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1817
+    },
+    {
       "id": "ai-guided-fuzzing-2026",
       "title": "AI-Guided Fuzzing in 2026: A Practical Guide for Testers",
       "slug": "ai-guided-fuzzing-2026",
@@ -3831,6 +3854,12 @@
   ],
   "categories": [],
   "tags": [
+    "gpu-infrastructure",
+    "kubernetes",
+    "ai-workloads",
+    "autoscaling",
+    "cost-optimization",
+    "mlops",
     "fuzzing",
     "ai-testing",
     "security-testing",
@@ -3852,7 +3881,6 @@
     "ebpf",
     "observability",
     "devsecops",
-    "kubernetes",
     "cilium",
     "performance-engineering",
     "eu-ai-act",
@@ -3919,7 +3947,6 @@
     "on-device-ai",
     "small-language-models",
     "quantization",
-    "mlops",
     "post-quantum-cryptography",
     "quantum-safe",
     "nist",
@@ -4001,7 +4028,6 @@
     "prompt-engineering",
     "finops",
     "cloud-costs",
-    "cost-optimization",
     "aws",
     "azure",
     "gcp",
@@ -4395,15 +4421,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 170,
-    "publishedPosts": 170,
+    "totalPosts": 171,
+    "publishedPosts": 171,
     "draftPosts": 0,
-    "featuredPosts": 170,
+    "featuredPosts": 171,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 562
+    "tagsCount": 565
   },
   "settings": {
     "postsPerPage": 12,
@@ -4414,5 +4440,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-04T10:02:22.711Z"
+  "generatedAt": "2026-12-05T10:02:09.707Z"
 }
