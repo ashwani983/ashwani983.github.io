@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-for-extreme-weather-prediction-2026",
+      "title": "AI for Extreme Weather Prediction in 2026: A Practical Guide to Neural Forecasting",
+      "slug": "ai-for-extreme-weather-prediction-2026",
+      "file": "others/2026-12-06-ai-for-extreme-weather-prediction-2026.md",
+      "date": "2026-12-06",
+      "excerpt": "Explore how neural weather models like GraphCast and GenCast are transforming extreme weather prediction in 2026, with practical guidance on adoption.",
+      "content": "blog.html?post=ai-for-extreme-weather-prediction-2026",
+      "readTime": "10 min read",
+      "tags": [
+        "ai-weather-forecasting",
+        "climate-ai",
+        "graphcast",
+        "neural-weather-models",
+        "extreme-weather",
+        "mlops"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2489
+    },
+    {
       "id": "gpu-infrastructure-ai-workloads-2026",
       "title": "GPU Infrastructure for AI Workloads in 2026: Scheduling, Scaling, and Cost Control",
       "slug": "gpu-infrastructure-ai-workloads-2026",
@@ -3854,12 +3877,17 @@
   ],
   "categories": [],
   "tags": [
+    "ai-weather-forecasting",
+    "climate-ai",
+    "graphcast",
+    "neural-weather-models",
+    "extreme-weather",
+    "mlops",
     "gpu-infrastructure",
     "kubernetes",
     "ai-workloads",
     "autoscaling",
     "cost-optimization",
-    "mlops",
     "fuzzing",
     "ai-testing",
     "security-testing",
@@ -4421,15 +4449,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 171,
-    "publishedPosts": 171,
+    "totalPosts": 172,
+    "publishedPosts": 172,
     "draftPosts": 0,
-    "featuredPosts": 171,
+    "featuredPosts": 172,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 565
+    "tagsCount": 570
   },
   "settings": {
     "postsPerPage": 12,
@@ -4440,5 +4468,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-05T10:02:09.707Z"
+  "generatedAt": "2026-12-06T10:02:22.182Z"
 }
