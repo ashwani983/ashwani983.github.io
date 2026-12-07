@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-gateways-2026-developer-guide",
+      "title": "AI Gateways in 2026: A Developer's Guide to Routing, Resilience, and Cost Control",
+      "slug": "ai-gateways-2026-developer-guide",
+      "file": "developer/2026-12-07-ai-gateways-2026-developer-guide.md",
+      "date": "2026-12-07",
+      "excerpt": "Learn how AI gateways centralize LLM routing, caching, retries, cost tracking, and observability in 2026. A practical developer guide with architecture and real-world examples.",
+      "content": "blog.html?post=ai-gateways-2026-developer-guide",
+      "readTime": "9 min read",
+      "tags": [
+        "ai-gateway",
+        "llm-routing",
+        "cost-optimization",
+        "rate-limiting",
+        "observability",
+        "ai-infrastructure"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2262
+    },
+    {
       "id": "ai-for-extreme-weather-prediction-2026",
       "title": "AI for Extreme Weather Prediction in 2026: A Practical Guide to Neural Forecasting",
       "slug": "ai-for-extreme-weather-prediction-2026",
@@ -3877,6 +3900,12 @@
   ],
   "categories": [],
   "tags": [
+    "ai-gateway",
+    "llm-routing",
+    "cost-optimization",
+    "rate-limiting",
+    "observability",
+    "ai-infrastructure",
     "ai-weather-forecasting",
     "climate-ai",
     "graphcast",
@@ -3887,7 +3916,6 @@
     "kubernetes",
     "ai-workloads",
     "autoscaling",
-    "cost-optimization",
     "fuzzing",
     "ai-testing",
     "security-testing",
@@ -3907,7 +3935,6 @@
     "eeg",
     "neuroethics",
     "ebpf",
-    "observability",
     "devsecops",
     "cilium",
     "performance-engineering",
@@ -4449,15 +4476,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 172,
-    "publishedPosts": 172,
+    "totalPosts": 173,
+    "publishedPosts": 173,
     "draftPosts": 0,
-    "featuredPosts": 172,
+    "featuredPosts": 173,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 570
+    "tagsCount": 574
   },
   "settings": {
     "postsPerPage": 12,
@@ -4468,5 +4495,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-06T10:02:22.182Z"
+  "generatedAt": "2026-12-07T10:02:13.770Z"
 }
