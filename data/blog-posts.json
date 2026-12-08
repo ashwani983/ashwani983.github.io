@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "testing-rag-systems-2026",
+      "title": "Testing RAG Systems in 2026: A Practical Guide for Testers",
+      "slug": "testing-rag-systems-2026",
+      "file": "tester/2026-12-08-testing-rag-systems-2026.md",
+      "date": "2026-12-08",
+      "excerpt": "Learn how to test RAG systems in 2026: retrieval quality, grounding, hallucination, performance, security, and the tools and metrics that matter.",
+      "content": "blog.html?post=testing-rag-systems-2026",
+      "readTime": "9 min read",
+      "tags": [
+        "rag-testing",
+        "retrieval-augmented-generation",
+        "llm-testing",
+        "qa",
+        "ai-testing",
+        "eval"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2407
+    },
+    {
       "id": "ai-gateways-2026-developer-guide",
       "title": "AI Gateways in 2026: A Developer's Guide to Routing, Resilience, and Cost Control",
       "slug": "ai-gateways-2026-developer-guide",
@@ -3900,6 +3923,12 @@
   ],
   "categories": [],
   "tags": [
+    "rag-testing",
+    "retrieval-augmented-generation",
+    "llm-testing",
+    "qa",
+    "ai-testing",
+    "eval",
     "ai-gateway",
     "llm-routing",
     "cost-optimization",
@@ -3917,9 +3946,7 @@
     "ai-workloads",
     "autoscaling",
     "fuzzing",
-    "ai-testing",
     "security-testing",
-    "qa",
     "llm",
     "vulnerability-discovery",
     "developer-productivity",
@@ -3997,8 +4024,6 @@
     "sbom",
     "attestation",
     "agent-testing",
-    "llm-testing",
-    "eval",
     "on-device-ai",
     "small-language-models",
     "quantization",
@@ -4476,15 +4501,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 173,
-    "publishedPosts": 173,
+    "totalPosts": 174,
+    "publishedPosts": 174,
     "draftPosts": 0,
-    "featuredPosts": 173,
+    "featuredPosts": 174,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 574
+    "tagsCount": 576
   },
   "settings": {
     "postsPerPage": 12,
@@ -4495,5 +4520,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-07T10:02:13.770Z"
+  "generatedAt": "2026-12-08T10:02:24.956Z"
 }
