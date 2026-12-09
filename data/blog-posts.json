@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "progressive-delivery-2026",
+      "title": "Progressive Delivery in 2026: A Practical Guide to Canary Releases, Feature Flags, and Automated Rollbacks",
+      "slug": "progressive-delivery-2026",
+      "file": "devops/2026-12-09-progressive-delivery-2026.md",
+      "date": "2026-12-09",
+      "excerpt": "Learn progressive delivery in 2026: canary releases, feature flags, and automated rollbacks. A practical guide to safe, fast deployments.",
+      "content": "blog.html?post=progressive-delivery-2026",
+      "readTime": "7 min read",
+      "tags": [
+        "progressive-delivery",
+        "canary-releases",
+        "feature-flags",
+        "gitops",
+        "sre",
+        "deployment-strategies"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1925
+    },
+    {
       "id": "testing-rag-systems-2026",
       "title": "Testing RAG Systems in 2026: A Practical Guide for Testers",
       "slug": "testing-rag-systems-2026",
@@ -3923,6 +3946,12 @@
   ],
   "categories": [],
   "tags": [
+    "progressive-delivery",
+    "canary-releases",
+    "feature-flags",
+    "gitops",
+    "sre",
+    "deployment-strategies",
     "rag-testing",
     "retrieval-augmented-generation",
     "llm-testing",
@@ -3984,7 +4013,6 @@
     "devops",
     "incident-response",
     "self-healing",
-    "sre",
     "performance-testing",
     "llm-latency",
     "load-testing",
@@ -4127,7 +4155,6 @@
     "Query Optimization",
     "Databases",
     "Performance",
-    "gitops",
     "continuous-delivery",
     "infrastructure-as-code",
     "declarative",
@@ -4501,15 +4528,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 174,
-    "publishedPosts": 174,
+    "totalPosts": 175,
+    "publishedPosts": 175,
     "draftPosts": 0,
-    "featuredPosts": 174,
+    "featuredPosts": 175,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 576
+    "tagsCount": 580
   },
   "settings": {
     "postsPerPage": 12,
@@ -4520,5 +4547,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-08T10:02:24.956Z"
+  "generatedAt": "2026-12-09T10:02:16.947Z"
 }
