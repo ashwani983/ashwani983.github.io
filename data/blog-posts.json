@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "spatial-computing-2026-practical-guide",
+      "title": "Spatial Computing in 2026: A Practical Guide to Designing Immersive Experiences",
+      "slug": "spatial-computing-2026-practical-guide",
+      "file": "others/2026-12-10-spatial-computing-2026-practical-guide.md",
+      "date": "2026-12-10",
+      "excerpt": "Learn how spatial computing works in 2026: hardware, SDKs, design principles, and a real-world example. A practical guide for developers building immersive apps.",
+      "content": "blog.html?post=spatial-computing-2026-practical-guide",
+      "readTime": "7 min read",
+      "tags": [
+        "spatial-computing",
+        "ar-vr",
+        "mixed-reality",
+        "xr",
+        "immersive-experiences",
+        "visionos"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1916
+    },
+    {
       "id": "progressive-delivery-2026",
       "title": "Progressive Delivery in 2026: A Practical Guide to Canary Releases, Feature Flags, and Automated Rollbacks",
       "slug": "progressive-delivery-2026",
@@ -3946,6 +3969,12 @@
   ],
   "categories": [],
   "tags": [
+    "spatial-computing",
+    "ar-vr",
+    "mixed-reality",
+    "xr",
+    "immersive-experiences",
+    "visionos",
     "progressive-delivery",
     "canary-releases",
     "feature-flags",
@@ -4528,15 +4557,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 175,
-    "publishedPosts": 175,
+    "totalPosts": 176,
+    "publishedPosts": 176,
     "draftPosts": 0,
-    "featuredPosts": 175,
+    "featuredPosts": 176,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 580
+    "tagsCount": 586
   },
   "settings": {
     "postsPerPage": 12,
@@ -4547,5 +4576,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-09T10:02:16.947Z"
+  "generatedAt": "2026-12-10T10:02:16.151Z"
 }
