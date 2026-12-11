@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "llm-caching-2026-developer-guide",
+      "title": "LLM Caching in 2026: A Developer's Guide to Cutting Cost and Latency",
+      "slug": "llm-caching-2026-developer-guide",
+      "file": "developer/2026-12-11-llm-caching-2026-developer-guide.md",
+      "date": "2026-12-11",
+      "excerpt": "Learn how to use KV caching, prompt caching, and semantic caching in 2026 to slash LLM costs by up to 80% while improving response times. A practical developer guide.",
+      "content": "blog.html?post=llm-caching-2026-developer-guide",
+      "readTime": "9 min read",
+      "tags": [
+        "llm-caching",
+        "prompt-caching",
+        "semantic-caching",
+        "cost-optimization",
+        "latency",
+        "ai-development"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2269
+    },
+    {
       "id": "spatial-computing-2026-practical-guide",
       "title": "Spatial Computing in 2026: A Practical Guide to Designing Immersive Experiences",
       "slug": "spatial-computing-2026-practical-guide",
@@ -3969,6 +3992,12 @@
   ],
   "categories": [],
   "tags": [
+    "llm-caching",
+    "prompt-caching",
+    "semantic-caching",
+    "cost-optimization",
+    "latency",
+    "ai-development",
     "spatial-computing",
     "ar-vr",
     "mixed-reality",
@@ -3989,7 +4018,6 @@
     "eval",
     "ai-gateway",
     "llm-routing",
-    "cost-optimization",
     "rate-limiting",
     "observability",
     "ai-infrastructure",
@@ -4068,7 +4096,6 @@
     "llm-inference",
     "parallel-generation",
     "structured-output",
-    "ai-development",
     "generative-ai",
     "ai-for-science",
     "foundation-models",
@@ -4557,15 +4584,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 176,
-    "publishedPosts": 176,
+    "totalPosts": 177,
+    "publishedPosts": 177,
     "draftPosts": 0,
-    "featuredPosts": 176,
+    "featuredPosts": 177,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 586
+    "tagsCount": 590
   },
   "settings": {
     "postsPerPage": 12,
@@ -4576,5 +4603,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-10T10:02:16.151Z"
+  "generatedAt": "2026-12-11T10:16:39.017Z"
 }
