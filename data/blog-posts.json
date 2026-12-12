@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "testing-multimodal-ai-systems-2026",
+      "title": "Testing Multimodal AI Systems in 2026: A Practical Guide for Testers",
+      "slug": "testing-multimodal-ai-systems-2026",
+      "file": "tester/2026-12-12-testing-multimodal-ai-systems-2026.md",
+      "date": "2026-12-12",
+      "excerpt": "Learn how to test multimodal AI systems in 2026: cross-modal consistency, grounding, adversarial robustness, safety, and performance testing for vision-language and audio models.",
+      "content": "blog.html?post=testing-multimodal-ai-systems-2026",
+      "readTime": "9 min read",
+      "tags": [
+        "multimodal-testing",
+        "ai-testing",
+        "vision-language-models",
+        "qa",
+        "llm-testing",
+        "eval"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2276
+    },
+    {
       "id": "llm-caching-2026-developer-guide",
       "title": "LLM Caching in 2026: A Developer's Guide to Cutting Cost and Latency",
       "slug": "llm-caching-2026-developer-guide",
@@ -3992,6 +4015,12 @@
   ],
   "categories": [],
   "tags": [
+    "multimodal-testing",
+    "ai-testing",
+    "vision-language-models",
+    "qa",
+    "llm-testing",
+    "eval",
     "llm-caching",
     "prompt-caching",
     "semantic-caching",
@@ -4012,10 +4041,6 @@
     "deployment-strategies",
     "rag-testing",
     "retrieval-augmented-generation",
-    "llm-testing",
-    "qa",
-    "ai-testing",
-    "eval",
     "ai-gateway",
     "llm-routing",
     "rate-limiting",
@@ -4584,15 +4609,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 177,
-    "publishedPosts": 177,
+    "totalPosts": 178,
+    "publishedPosts": 178,
     "draftPosts": 0,
-    "featuredPosts": 177,
+    "featuredPosts": 178,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 590
+    "tagsCount": 592
   },
   "settings": {
     "postsPerPage": 12,
@@ -4603,5 +4628,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-11T10:16:39.017Z"
+  "generatedAt": "2026-12-12T10:02:26.448Z"
 }
