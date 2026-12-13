@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "zero-trust-networking-2026",
+      "title": "Zero Trust Networking in 2026: A Practical Guide for Kubernetes and Multi-Cloud Platforms",
+      "slug": "zero-trust-networking-2026",
+      "file": "devops/2026-12-13-zero-trust-networking-2026.md",
+      "date": "2026-12-13",
+      "excerpt": "Implement zero trust networking in 2026 for Kubernetes and multi-cloud environments. Practical patterns for identity, policy, and eBPF-based enforcement.",
+      "content": "blog.html?post=zero-trust-networking-2026",
+      "readTime": "9 min read",
+      "tags": [
+        "zero-trust",
+        "network-security",
+        "kubernetes",
+        "devsecops",
+        "service-mesh",
+        "cloud-security"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2192
+    },
+    {
       "id": "testing-multimodal-ai-systems-2026",
       "title": "Testing Multimodal AI Systems in 2026: A Practical Guide for Testers",
       "slug": "testing-multimodal-ai-systems-2026",
@@ -4015,6 +4038,12 @@
   ],
   "categories": [],
   "tags": [
+    "zero-trust",
+    "network-security",
+    "kubernetes",
+    "devsecops",
+    "service-mesh",
+    "cloud-security",
     "multimodal-testing",
     "ai-testing",
     "vision-language-models",
@@ -4053,7 +4082,6 @@
     "extreme-weather",
     "mlops",
     "gpu-infrastructure",
-    "kubernetes",
     "ai-workloads",
     "autoscaling",
     "fuzzing",
@@ -4073,7 +4101,6 @@
     "eeg",
     "neuroethics",
     "ebpf",
-    "devsecops",
     "cilium",
     "performance-engineering",
     "eu-ai-act",
@@ -4609,15 +4636,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 178,
-    "publishedPosts": 178,
+    "totalPosts": 179,
+    "publishedPosts": 179,
     "draftPosts": 0,
-    "featuredPosts": 178,
+    "featuredPosts": 179,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 592
+    "tagsCount": 596
   },
   "settings": {
     "postsPerPage": 12,
@@ -4628,5 +4655,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-12T10:02:26.448Z"
+  "generatedAt": "2026-12-13T10:02:36.677Z"
 }
