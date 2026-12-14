@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "autonomous-vehicles-in-2026",
+      "title": "Autonomous Vehicles in 2026: A Practical Guide to Robotaxis, Safety Cases, and the Road Ahead",
+      "slug": "autonomous-vehicles-in-2026",
+      "file": "others/2026-12-14-autonomous-vehicles-in-2026.md",
+      "date": "2026-12-14",
+      "excerpt": "A practical guide to autonomous driving in 2026: how robotaxi stacks work, safety cases, simulation, economics, and the road ahead.",
+      "content": "blog.html?post=autonomous-vehicles-in-2026",
+      "readTime": "9 min read",
+      "tags": [
+        "autonomous-vehicles",
+        "robotaxis",
+        "ai-safety",
+        "self-driving-cars",
+        "transportation",
+        "edge-ai"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2509
+    },
+    {
       "id": "zero-trust-networking-2026",
       "title": "Zero Trust Networking in 2026: A Practical Guide for Kubernetes and Multi-Cloud Platforms",
       "slug": "zero-trust-networking-2026",
@@ -4038,6 +4061,12 @@
   ],
   "categories": [],
   "tags": [
+    "autonomous-vehicles",
+    "robotaxis",
+    "ai-safety",
+    "self-driving-cars",
+    "transportation",
+    "edge-ai",
     "zero-trust",
     "network-security",
     "kubernetes",
@@ -4134,7 +4163,6 @@
     "secure-coding",
     "neuromorphic-computing",
     "brain-inspired-computing",
-    "edge-ai",
     "low-power-ai",
     "spiking-neural-networks",
     "ephemeral-environments",
@@ -4636,15 +4664,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 179,
-    "publishedPosts": 179,
+    "totalPosts": 180,
+    "publishedPosts": 180,
     "draftPosts": 0,
-    "featuredPosts": 179,
+    "featuredPosts": 180,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 596
+    "tagsCount": 601
   },
   "settings": {
     "postsPerPage": 12,
@@ -4655,5 +4683,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-13T10:02:36.677Z"
+  "generatedAt": "2026-12-14T10:02:15.076Z"
 }
