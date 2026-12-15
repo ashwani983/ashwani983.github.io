@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "agent-memory-systems-2026",
+      "title": "Agent Memory in 2026: A Developer's Guide to Building Persistent Context for AI Agents",
+      "slug": "agent-memory-systems-2026",
+      "file": "developer/2026-12-15-agent-memory-systems-2026.md",
+      "date": "2026-12-15",
+      "excerpt": "Learn how to design agent memory systems in 2026: memory types, vector stores, retrieval patterns, and pitfalls for building persistent, production-grade AI agents.",
+      "content": "blog.html?post=agent-memory-systems-2026",
+      "readTime": "10 min read",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "llm-context",
+        "vector-databases",
+        "ai-development",
+        "context-engineering"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2522
+    },
+    {
       "id": "autonomous-vehicles-in-2026",
       "title": "Autonomous Vehicles in 2026: A Practical Guide to Robotaxis, Safety Cases, and the Road Ahead",
       "slug": "autonomous-vehicles-in-2026",
@@ -4061,6 +4084,12 @@
   ],
   "categories": [],
   "tags": [
+    "agent-memory",
+    "ai-agents",
+    "llm-context",
+    "vector-databases",
+    "ai-development",
+    "context-engineering",
     "autonomous-vehicles",
     "robotaxis",
     "ai-safety",
@@ -4084,7 +4113,6 @@
     "semantic-caching",
     "cost-optimization",
     "latency",
-    "ai-development",
     "spatial-computing",
     "ar-vr",
     "mixed-reality",
@@ -4147,7 +4175,6 @@
     "vla-models",
     "ai-hardware",
     "automation",
-    "ai-agents",
     "devops",
     "incident-response",
     "self-healing",
@@ -4664,15 +4691,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 180,
-    "publishedPosts": 180,
+    "totalPosts": 181,
+    "publishedPosts": 181,
     "draftPosts": 0,
-    "featuredPosts": 180,
+    "featuredPosts": 181,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 601
+    "tagsCount": 605
   },
   "settings": {
     "postsPerPage": 12,
@@ -4683,5 +4710,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-14T10:02:15.076Z"
+  "generatedAt": "2026-12-15T10:02:29.316Z"
 }
