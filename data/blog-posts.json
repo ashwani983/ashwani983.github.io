@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "testing-voice-ai-agents-2026",
+      "title": "Testing Voice AI Agents in 2026: A Practical Guide for QA Engineers",
+      "slug": "testing-voice-ai-agents-2026",
+      "file": "tester/2026-12-16-testing-voice-ai-agents-2026.md",
+      "date": "2026-12-16",
+      "excerpt": "Learn how to test voice AI agents in 2026: ASR accuracy, latency budgets, dialogue management, TTS quality, and real-world acoustic challenges.",
+      "content": "blog.html?post=testing-voice-ai-agents-2026",
+      "readTime": "11 min read",
+      "tags": [
+        "voice-ai-testing",
+        "ai-testing",
+        "qa",
+        "speech-recognition",
+        "llm-testing",
+        "test-automation"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2737
+    },
+    {
       "id": "agent-memory-systems-2026",
       "title": "Agent Memory in 2026: A Developer's Guide to Building Persistent Context for AI Agents",
       "slug": "agent-memory-systems-2026",
@@ -4084,6 +4107,12 @@
   ],
   "categories": [],
   "tags": [
+    "voice-ai-testing",
+    "ai-testing",
+    "qa",
+    "speech-recognition",
+    "llm-testing",
+    "test-automation",
     "agent-memory",
     "ai-agents",
     "llm-context",
@@ -4103,10 +4132,7 @@
     "service-mesh",
     "cloud-security",
     "multimodal-testing",
-    "ai-testing",
     "vision-language-models",
-    "qa",
-    "llm-testing",
     "eval",
     "llm-caching",
     "prompt-caching",
@@ -4197,7 +4223,6 @@
     "ci-cd",
     "mutation-testing",
     "test-quality",
-    "test-automation",
     "code-coverage",
     "diffusion-llms",
     "llm-inference",
@@ -4691,15 +4716,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 181,
-    "publishedPosts": 181,
+    "totalPosts": 182,
+    "publishedPosts": 182,
     "draftPosts": 0,
-    "featuredPosts": 181,
+    "featuredPosts": 182,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 605
+    "tagsCount": 607
   },
   "settings": {
     "postsPerPage": 12,
@@ -4710,5 +4735,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-15T10:02:29.316Z"
+  "generatedAt": "2026-12-16T10:02:41.283Z"
 }
