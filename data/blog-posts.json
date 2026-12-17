@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "kubernetes-at-the-edge-2026",
+      "title": "Kubernetes at the Edge in 2026: A Practical Guide to Managing Distributed Clusters",
+      "slug": "kubernetes-at-the-edge-2026",
+      "file": "devops/2026-12-17-kubernetes-at-the-edge-2026.md",
+      "date": "2026-12-17",
+      "excerpt": "Learn how to manage Kubernetes clusters at the edge in 2026: architecture patterns, GitOps rollout strategies, observability, and real-world lessons.",
+      "content": "blog.html?post=kubernetes-at-the-edge-2026",
+      "readTime": "8 min read",
+      "tags": [
+        "kubernetes",
+        "edge-computing",
+        "k3s",
+        "gitops",
+        "iot",
+        "devops"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2205
+    },
+    {
       "id": "testing-voice-ai-agents-2026",
       "title": "Testing Voice AI Agents in 2026: A Practical Guide for QA Engineers",
       "slug": "testing-voice-ai-agents-2026",
@@ -4107,6 +4130,12 @@
   ],
   "categories": [],
   "tags": [
+    "kubernetes",
+    "edge-computing",
+    "k3s",
+    "gitops",
+    "iot",
+    "devops",
     "voice-ai-testing",
     "ai-testing",
     "qa",
@@ -4127,7 +4156,6 @@
     "edge-ai",
     "zero-trust",
     "network-security",
-    "kubernetes",
     "devsecops",
     "service-mesh",
     "cloud-security",
@@ -4148,7 +4176,6 @@
     "progressive-delivery",
     "canary-releases",
     "feature-flags",
-    "gitops",
     "sre",
     "deployment-strategies",
     "rag-testing",
@@ -4201,7 +4228,6 @@
     "vla-models",
     "ai-hardware",
     "automation",
-    "devops",
     "incident-response",
     "self-healing",
     "performance-testing",
@@ -4266,7 +4292,6 @@
     "ai-code-review",
     "pull-requests",
     "digital-twins",
-    "iot",
     "simulation",
     "industry-4-0",
     "data-analytics",
@@ -4304,7 +4329,6 @@
     "self-healing-tests",
     "webassembly",
     "wasm",
-    "edge-computing",
     "wasi",
     "serverless",
     "backend",
@@ -4716,15 +4740,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 182,
-    "publishedPosts": 182,
+    "totalPosts": 183,
+    "publishedPosts": 183,
     "draftPosts": 0,
-    "featuredPosts": 182,
+    "featuredPosts": 183,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 607
+    "tagsCount": 608
   },
   "settings": {
     "postsPerPage": 12,
@@ -4735,5 +4759,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-16T10:02:41.283Z"
+  "generatedAt": "2026-12-17T10:02:19.970Z"
 }
