@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-precision-agriculture-2026-smart-farming",
+      "title": "AI in Precision Agriculture in 2026: A Practical Guide to Smart Farming",
+      "slug": "ai-precision-agriculture-2026-smart-farming",
+      "file": "others/2026-12-18-ai-precision-agriculture-2026-smart-farming.md",
+      "date": "2026-12-18",
+      "excerpt": "Discover how AI-powered precision agriculture is transforming farming in 2026: computer vision, edge AI, LLM advisors, and real-world smart farming applications.",
+      "content": "blog.html?post=ai-precision-agriculture-2026-smart-farming",
+      "readTime": "10 min read",
+      "tags": [
+        "precision-agriculture",
+        "smart-farming",
+        "agritech",
+        "edge-ai",
+        "computer-vision",
+        "llm-advisors"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2564
+    },
+    {
       "id": "kubernetes-at-the-edge-2026",
       "title": "Kubernetes at the Edge in 2026: A Practical Guide to Managing Distributed Clusters",
       "slug": "kubernetes-at-the-edge-2026",
@@ -4130,6 +4153,12 @@
   ],
   "categories": [],
   "tags": [
+    "precision-agriculture",
+    "smart-farming",
+    "agritech",
+    "edge-ai",
+    "computer-vision",
+    "llm-advisors",
     "kubernetes",
     "edge-computing",
     "k3s",
@@ -4153,7 +4182,6 @@
     "ai-safety",
     "self-driving-cars",
     "transportation",
-    "edge-ai",
     "zero-trust",
     "network-security",
     "devsecops",
@@ -4740,15 +4768,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 183,
-    "publishedPosts": 183,
+    "totalPosts": 184,
+    "publishedPosts": 184,
     "draftPosts": 0,
-    "featuredPosts": 183,
+    "featuredPosts": 184,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 608
+    "tagsCount": 613
   },
   "settings": {
     "postsPerPage": 12,
@@ -4759,5 +4787,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-17T10:02:19.970Z"
+  "generatedAt": "2026-12-18T10:02:18.580Z"
 }
