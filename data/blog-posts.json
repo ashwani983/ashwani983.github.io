@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "structured-outputs-constrained-decoding",
+      "title": "Structured Outputs in 2026: A Developer's Guide to Constrained Decoding and Reliable JSON",
+      "slug": "structured-outputs-constrained-decoding",
+      "file": "developer/2026-12-19-structured-outputs-constrained-decoding.md",
+      "date": "2026-12-19",
+      "excerpt": "Learn how to get reliable, schema-valid JSON from LLMs in 2026 using JSON mode, grammar-based constrained decoding, and tool calling.",
+      "content": "blog.html?post=structured-outputs-constrained-decoding",
+      "readTime": "7 min read",
+      "tags": [
+        "structured-outputs",
+        "constrained-decoding",
+        "json-schema",
+        "llm-inference",
+        "function-calling",
+        "ai-development"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1897
+    },
+    {
       "id": "ai-precision-agriculture-2026-smart-farming",
       "title": "AI in Precision Agriculture in 2026: A Practical Guide to Smart Farming",
       "slug": "ai-precision-agriculture-2026-smart-farming",
@@ -4153,6 +4176,12 @@
   ],
   "categories": [],
   "tags": [
+    "structured-outputs",
+    "constrained-decoding",
+    "json-schema",
+    "llm-inference",
+    "function-calling",
+    "ai-development",
     "precision-agriculture",
     "smart-farming",
     "agritech",
@@ -4175,7 +4204,6 @@
     "ai-agents",
     "llm-context",
     "vector-databases",
-    "ai-development",
     "context-engineering",
     "autonomous-vehicles",
     "robotaxis",
@@ -4279,7 +4307,6 @@
     "test-quality",
     "code-coverage",
     "diffusion-llms",
-    "llm-inference",
     "parallel-generation",
     "structured-output",
     "generative-ai",
@@ -4768,15 +4795,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 184,
-    "publishedPosts": 184,
+    "totalPosts": 185,
+    "publishedPosts": 185,
     "draftPosts": 0,
-    "featuredPosts": 184,
+    "featuredPosts": 185,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 613
+    "tagsCount": 617
   },
   "settings": {
     "postsPerPage": 12,
@@ -4787,5 +4814,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-18T10:02:18.580Z"
+  "generatedAt": "2026-12-19T10:01:13.988Z"
 }
