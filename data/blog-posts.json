@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "testing-multi-agent-systems-2026",
+      "title": "Testing Multi-Agent Systems in 2026: A Practical Guide for QA Engineers",
+      "slug": "testing-multi-agent-systems-2026",
+      "file": "tester/2026-12-20-testing-multi-agent-systems-2026.md",
+      "date": "2026-12-20",
+      "excerpt": "Learn how to test multi-agent AI systems in 2026: inter-agent communication, orchestration, emergent behavior, and failure recovery.",
+      "content": "blog.html?post=testing-multi-agent-systems-2026",
+      "readTime": "12 min read",
+      "tags": [
+        "multi-agent-testing",
+        "ai-agents",
+        "agent-orchestration",
+        "qa",
+        "llm-testing",
+        "ai-testing"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2936
+    },
+    {
       "id": "structured-outputs-constrained-decoding",
       "title": "Structured Outputs in 2026: A Developer's Guide to Constrained Decoding and Reliable JSON",
       "slug": "structured-outputs-constrained-decoding",
@@ -4176,6 +4199,12 @@
   ],
   "categories": [],
   "tags": [
+    "multi-agent-testing",
+    "ai-agents",
+    "agent-orchestration",
+    "qa",
+    "llm-testing",
+    "ai-testing",
     "structured-outputs",
     "constrained-decoding",
     "json-schema",
@@ -4195,13 +4224,9 @@
     "iot",
     "devops",
     "voice-ai-testing",
-    "ai-testing",
-    "qa",
     "speech-recognition",
-    "llm-testing",
     "test-automation",
     "agent-memory",
-    "ai-agents",
     "llm-context",
     "vector-databases",
     "context-engineering",
@@ -4795,15 +4820,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 185,
-    "publishedPosts": 185,
+    "totalPosts": 186,
+    "publishedPosts": 186,
     "draftPosts": 0,
-    "featuredPosts": 185,
+    "featuredPosts": 186,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 617
+    "tagsCount": 619
   },
   "settings": {
     "postsPerPage": 12,
@@ -4814,5 +4839,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-19T10:01:13.988Z"
+  "generatedAt": "2026-12-20T10:01:40.268Z"
 }
