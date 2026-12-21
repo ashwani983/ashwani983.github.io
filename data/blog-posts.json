@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-observability-2026",
+      "title": "Observability for AI Applications in 2026: A Practical Guide to Tracing LLMs and Keeping AI Reliable",
+      "slug": "ai-observability-2026",
+      "file": "devops/2026-12-21-ai-observability-2026.md",
+      "date": "2026-12-21",
+      "excerpt": "Learn to observe AI apps in 2026: trace LLM calls, track tokens, cost, and latency, evaluate output quality, and unify telemetry with OpenTelemetry.",
+      "content": "blog.html?post=ai-observability-2026",
+      "readTime": "7 min read",
+      "tags": [
+        "ai-observability",
+        "llm-tracing",
+        "opentelemetry",
+        "genai",
+        "sre",
+        "devops"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1905
+    },
+    {
       "id": "testing-multi-agent-systems-2026",
       "title": "Testing Multi-Agent Systems in 2026: A Practical Guide for QA Engineers",
       "slug": "testing-multi-agent-systems-2026",
@@ -4199,6 +4222,12 @@
   ],
   "categories": [],
   "tags": [
+    "ai-observability",
+    "llm-tracing",
+    "opentelemetry",
+    "genai",
+    "sre",
+    "devops",
     "multi-agent-testing",
     "ai-agents",
     "agent-orchestration",
@@ -4222,7 +4251,6 @@
     "k3s",
     "gitops",
     "iot",
-    "devops",
     "voice-ai-testing",
     "speech-recognition",
     "test-automation",
@@ -4257,7 +4285,6 @@
     "progressive-delivery",
     "canary-releases",
     "feature-flags",
-    "sre",
     "deployment-strategies",
     "rag-testing",
     "retrieval-augmented-generation",
@@ -4403,7 +4430,6 @@
     "energy-efficiency",
     "cloud-computing",
     "esg",
-    "opentelemetry",
     "telemetry",
     "monitoring",
     "self-healing-tests",
@@ -4820,15 +4846,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 186,
-    "publishedPosts": 186,
+    "totalPosts": 187,
+    "publishedPosts": 187,
     "draftPosts": 0,
-    "featuredPosts": 186,
+    "featuredPosts": 187,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 619
+    "tagsCount": 622
   },
   "settings": {
     "postsPerPage": 12,
@@ -4839,5 +4865,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-20T10:01:40.268Z"
+  "generatedAt": "2026-12-21T10:01:19.630Z"
 }
