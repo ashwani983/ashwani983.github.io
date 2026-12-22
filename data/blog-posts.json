@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-in-space-exploration-2026",
+      "title": "AI in Space Exploration in 2026: A Practical Guide to Autonomous Missions and On-Board Intelligence",
+      "slug": "ai-in-space-exploration-2026",
+      "file": "others/2026-12-22-ai-in-space-exploration-2026.md",
+      "date": "2026-12-22",
+      "excerpt": "Learn how AI powers autonomous spacecraft, on-board intelligence, and mission planning in 2026. A practical guide for engineers building next-generation space systems.",
+      "content": "blog.html?post=ai-in-space-exploration-2026",
+      "readTime": "11 min read",
+      "tags": [
+        "ai-in-space",
+        "space-exploration",
+        "autonomous-navigation",
+        "edge-ai",
+        "earth-observation",
+        "mission-planning"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2608
+    },
+    {
       "id": "ai-observability-2026",
       "title": "Observability for AI Applications in 2026: A Practical Guide to Tracing LLMs and Keeping AI Reliable",
       "slug": "ai-observability-2026",
@@ -4222,6 +4245,12 @@
   ],
   "categories": [],
   "tags": [
+    "ai-in-space",
+    "space-exploration",
+    "autonomous-navigation",
+    "edge-ai",
+    "earth-observation",
+    "mission-planning",
     "ai-observability",
     "llm-tracing",
     "opentelemetry",
@@ -4243,7 +4272,6 @@
     "precision-agriculture",
     "smart-farming",
     "agritech",
-    "edge-ai",
     "computer-vision",
     "llm-advisors",
     "kubernetes",
@@ -4846,15 +4874,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 187,
-    "publishedPosts": 187,
+    "totalPosts": 188,
+    "publishedPosts": 188,
     "draftPosts": 0,
-    "featuredPosts": 187,
+    "featuredPosts": 188,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 622
+    "tagsCount": 627
   },
   "settings": {
     "postsPerPage": 12,
@@ -4865,5 +4893,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-21T10:01:19.630Z"
+  "generatedAt": "2026-12-22T10:01:59.905Z"
 }
