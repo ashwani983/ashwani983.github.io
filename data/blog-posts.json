@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "red-teaming-ai-2026-testers-guide",
+      "title": "Red-Teaming AI in 2026: A Practical Guide for Testers",
+      "slug": "red-teaming-ai-2026-testers-guide",
+      "file": "tester/2026-12-24-red-teaming-ai-2026-testers-guide.md",
+      "date": "2026-12-24",
+      "excerpt": "Learn how to red-team AI systems in 2026: attack libraries, jailbreak probes, harm taxonomies, automation frameworks, and a step-by-step workflow for QA engineers.",
+      "content": "blog.html?post=red-teaming-ai-2026-testers-guide",
+      "readTime": "13 min read",
+      "tags": [
+        "red-teaming",
+        "ai-safety",
+        "adversarial-testing",
+        "qa",
+        "llm-testing",
+        "security-testing"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 3215
+    },
+    {
       "id": "fine-tuning-open-weight-models-2026",
       "title": "Fine-Tuning in 2026: A Developer's Guide to Customizing Open-Weight Models",
       "slug": "fine-tuning-open-weight-models-2026",
@@ -4268,6 +4291,12 @@
   ],
   "categories": [],
   "tags": [
+    "red-teaming",
+    "ai-safety",
+    "adversarial-testing",
+    "qa",
+    "llm-testing",
+    "security-testing",
     "fine-tuning",
     "open-weight-models",
     "lora",
@@ -4289,8 +4318,6 @@
     "multi-agent-testing",
     "ai-agents",
     "agent-orchestration",
-    "qa",
-    "llm-testing",
     "ai-testing",
     "structured-outputs",
     "constrained-decoding",
@@ -4316,7 +4343,6 @@
     "context-engineering",
     "autonomous-vehicles",
     "robotaxis",
-    "ai-safety",
     "self-driving-cars",
     "transportation",
     "zero-trust",
@@ -4359,7 +4385,6 @@
     "ai-workloads",
     "autoscaling",
     "fuzzing",
-    "security-testing",
     "llm",
     "vulnerability-discovery",
     "developer-productivity",
@@ -4902,15 +4927,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 189,
-    "publishedPosts": 189,
+    "totalPosts": 190,
+    "publishedPosts": 190,
     "draftPosts": 0,
-    "featuredPosts": 189,
+    "featuredPosts": 190,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 632
+    "tagsCount": 634
   },
   "settings": {
     "postsPerPage": 12,
@@ -4921,5 +4946,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-23T10:01:24.131Z"
+  "generatedAt": "2026-12-24T10:01:32.469Z"
 }
