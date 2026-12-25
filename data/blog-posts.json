@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "gitops-for-machine-learning-2026",
+      "title": "GitOps for Machine Learning in 2026: A Practical Guide to Declarative ML Pipelines",
+      "slug": "gitops-for-machine-learning-2026",
+      "file": "devops/2026-12-25-gitops-for-machine-learning-2026.md",
+      "date": "2026-12-25",
+      "excerpt": "Learn how to apply GitOps to machine learning in 2026: declarative pipelines, data versioning, model registries, and safe rollbacks for production ML.",
+      "content": "blog.html?post=gitops-for-machine-learning-2026",
+      "readTime": "6 min read",
+      "tags": [
+        "gitops",
+        "mlops",
+        "machine-learning",
+        "kubernetes",
+        "continuous-delivery",
+        "reproducibility"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1694
+    },
+    {
       "id": "red-teaming-ai-2026-testers-guide",
       "title": "Red-Teaming AI in 2026: A Practical Guide for Testers",
       "slug": "red-teaming-ai-2026-testers-guide",
@@ -4291,6 +4314,12 @@
   ],
   "categories": [],
   "tags": [
+    "gitops",
+    "mlops",
+    "machine-learning",
+    "kubernetes",
+    "continuous-delivery",
+    "reproducibility",
     "red-teaming",
     "ai-safety",
     "adversarial-testing",
@@ -4329,10 +4358,8 @@
     "agritech",
     "computer-vision",
     "llm-advisors",
-    "kubernetes",
     "edge-computing",
     "k3s",
-    "gitops",
     "iot",
     "voice-ai-testing",
     "speech-recognition",
@@ -4380,7 +4407,6 @@
     "graphcast",
     "neural-weather-models",
     "extreme-weather",
-    "mlops",
     "gpu-infrastructure",
     "ai-workloads",
     "autoscaling",
@@ -4446,7 +4472,6 @@
     "ai-for-science",
     "foundation-models",
     "scientific-discovery",
-    "machine-learning",
     "materials-design",
     "protein-folding",
     "supply-chain-security",
@@ -4554,7 +4579,6 @@
     "Query Optimization",
     "Databases",
     "Performance",
-    "continuous-delivery",
     "infrastructure-as-code",
     "declarative",
     "OWASP",
@@ -4927,15 +4951,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 190,
-    "publishedPosts": 190,
+    "totalPosts": 191,
+    "publishedPosts": 191,
     "draftPosts": 0,
-    "featuredPosts": 190,
+    "featuredPosts": 191,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 634
+    "tagsCount": 635
   },
   "settings": {
     "postsPerPage": 12,
@@ -4946,5 +4970,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-24T10:01:32.469Z"
+  "generatedAt": "2026-12-25T10:01:13.681Z"
 }
