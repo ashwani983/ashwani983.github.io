@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-for-smart-grids-2026",
+      "title": "AI for Smart Grids in 2026: A Practical Guide to Grid-Scale Energy Intelligence",
+      "slug": "ai-for-smart-grids-2026",
+      "file": "others/2026-12-26-ai-for-smart-grids-2026.md",
+      "date": "2026-12-26",
+      "excerpt": "How AI transforms smart grids in 2026: load forecasting, predictive maintenance, DER orchestration, and demand response. A practical guide for energy teams.",
+      "content": "blog.html?post=ai-for-smart-grids-2026",
+      "readTime": "9 min read",
+      "tags": [
+        "ai-energy",
+        "smart-grids",
+        "energy-transition",
+        "renewable-energy",
+        "edge-ai",
+        "demand-response"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2480
+    },
+    {
       "id": "gitops-for-machine-learning-2026",
       "title": "GitOps for Machine Learning in 2026: A Practical Guide to Declarative ML Pipelines",
       "slug": "gitops-for-machine-learning-2026",
@@ -4314,6 +4337,12 @@
   ],
   "categories": [],
   "tags": [
+    "ai-energy",
+    "smart-grids",
+    "energy-transition",
+    "renewable-energy",
+    "edge-ai",
+    "demand-response",
     "gitops",
     "mlops",
     "machine-learning",
@@ -4335,7 +4364,6 @@
     "ai-in-space",
     "space-exploration",
     "autonomous-navigation",
-    "edge-ai",
     "earth-observation",
     "mission-planning",
     "ai-observability",
@@ -4951,15 +4979,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 191,
-    "publishedPosts": 191,
+    "totalPosts": 192,
+    "publishedPosts": 192,
     "draftPosts": 0,
-    "featuredPosts": 191,
+    "featuredPosts": 192,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 635
+    "tagsCount": 640
   },
   "settings": {
     "postsPerPage": 12,
@@ -4970,5 +4998,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-25T10:01:13.681Z"
+  "generatedAt": "2026-12-26T10:01:27.521Z"
 }
