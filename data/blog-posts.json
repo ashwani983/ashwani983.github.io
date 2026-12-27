@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "text-to-sql-2026-developer-guide",
+      "title": "Text-to-SQL in 2026: A Developer's Guide to Reliable Natural Language Database Interfaces",
+      "slug": "text-to-sql-2026-developer-guide",
+      "file": "developer/2026-12-27-text-to-sql-2026-developer-guide.md",
+      "date": "2026-12-27",
+      "excerpt": "Learn how to build reliable text-to-SQL systems in 2026: architecture patterns, semantic layers, validation, security, and evaluation.",
+      "content": "blog.html?post=text-to-sql-2026-developer-guide",
+      "readTime": "8 min read",
+      "tags": [
+        "text-to-sql",
+        "natural-language-databases",
+        "llm-applications",
+        "ai-development",
+        "sql-generation",
+        "semantic-layer"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2006
+    },
+    {
       "id": "ai-for-smart-grids-2026",
       "title": "AI for Smart Grids in 2026: A Practical Guide to Grid-Scale Energy Intelligence",
       "slug": "ai-for-smart-grids-2026",
@@ -4337,6 +4360,12 @@
   ],
   "categories": [],
   "tags": [
+    "text-to-sql",
+    "natural-language-databases",
+    "llm-applications",
+    "ai-development",
+    "sql-generation",
+    "semantic-layer",
     "ai-energy",
     "smart-grids",
     "energy-transition",
@@ -4360,7 +4389,6 @@
     "lora",
     "qlora",
     "llm-training",
-    "ai-development",
     "ai-in-space",
     "space-exploration",
     "autonomous-navigation",
@@ -4979,15 +5007,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 192,
-    "publishedPosts": 192,
+    "totalPosts": 193,
+    "publishedPosts": 193,
     "draftPosts": 0,
-    "featuredPosts": 192,
+    "featuredPosts": 193,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 640
+    "tagsCount": 645
   },
   "settings": {
     "postsPerPage": 12,
@@ -4998,5 +5026,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-26T10:01:27.521Z"
+  "generatedAt": "2026-12-27T10:01:43.543Z"
 }
