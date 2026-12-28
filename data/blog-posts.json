@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "testing-llm-hallucinations-2026",
+      "title": "Testing LLM Hallucinations in 2026: A Practical Guide for Testers",
+      "slug": "testing-llm-hallucinations-2026",
+      "file": "tester/2026-12-28-testing-llm-hallucinations-2026.md",
+      "date": "2026-12-28",
+      "excerpt": "Learn how to systematically test LLM hallucinations in 2026. Discover practical techniques, metrics, tools, and workflows for factuality testing of AI systems.",
+      "content": "blog.html?post=testing-llm-hallucinations-2026",
+      "readTime": "11 min read",
+      "tags": [
+        "llm-testing",
+        "hallucination-testing",
+        "factuality",
+        "qa",
+        "ai-testing",
+        "eval"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 2732
+    },
+    {
       "id": "text-to-sql-2026-developer-guide",
       "title": "Text-to-SQL in 2026: A Developer's Guide to Reliable Natural Language Database Interfaces",
       "slug": "text-to-sql-2026-developer-guide",
@@ -4360,6 +4383,12 @@
   ],
   "categories": [],
   "tags": [
+    "llm-testing",
+    "hallucination-testing",
+    "factuality",
+    "qa",
+    "ai-testing",
+    "eval",
     "text-to-sql",
     "natural-language-databases",
     "llm-applications",
@@ -4381,8 +4410,6 @@
     "red-teaming",
     "ai-safety",
     "adversarial-testing",
-    "qa",
-    "llm-testing",
     "security-testing",
     "fine-tuning",
     "open-weight-models",
@@ -4403,7 +4430,6 @@
     "multi-agent-testing",
     "ai-agents",
     "agent-orchestration",
-    "ai-testing",
     "structured-outputs",
     "constrained-decoding",
     "json-schema",
@@ -4435,7 +4461,6 @@
     "cloud-security",
     "multimodal-testing",
     "vision-language-models",
-    "eval",
     "llm-caching",
     "prompt-caching",
     "semantic-caching",
@@ -5007,15 +5032,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 193,
-    "publishedPosts": 193,
+    "totalPosts": 194,
+    "publishedPosts": 194,
     "draftPosts": 0,
-    "featuredPosts": 193,
+    "featuredPosts": 194,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 645
+    "tagsCount": 647
   },
   "settings": {
     "postsPerPage": 12,
@@ -5026,5 +5051,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-27T10:01:43.543Z"
+  "generatedAt": "2026-12-28T10:01:51.754Z"
 }
