@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "iac-drift-detection-reconciliation-2026",
+      "title": "IaC Drift in 2026: Detecting and Reconciling Infrastructure Divergence",
+      "slug": "iac-drift-detection-reconciliation-2026",
+      "file": "devops/2026-12-29-iac-drift-detection-reconciliation-2026.md",
+      "date": "2026-12-29",
+      "excerpt": "Learn how to detect and reconcile infrastructure drift in 2026 with GitOps, OpenTofu, and cloud-native scanning. Practical patterns for reliable DevOps.",
+      "content": "blog.html?post=iac-drift-detection-reconciliation-2026",
+      "readTime": "7 min read",
+      "tags": [
+        "iac-drift",
+        "infrastructure-as-code",
+        "gitops",
+        "terraform",
+        "devops",
+        "drift-detection"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1157
+    },
+    {
       "id": "testing-llm-hallucinations-2026",
       "title": "Testing LLM Hallucinations in 2026: A Practical Guide for Testers",
       "slug": "testing-llm-hallucinations-2026",
@@ -4383,6 +4406,12 @@
   ],
   "categories": [],
   "tags": [
+    "iac-drift",
+    "infrastructure-as-code",
+    "gitops",
+    "terraform",
+    "devops",
+    "drift-detection",
     "llm-testing",
     "hallucination-testing",
     "factuality",
@@ -4401,7 +4430,6 @@
     "renewable-energy",
     "edge-ai",
     "demand-response",
-    "gitops",
     "mlops",
     "machine-learning",
     "kubernetes",
@@ -4426,7 +4454,6 @@
     "opentelemetry",
     "genai",
     "sre",
-    "devops",
     "multi-agent-testing",
     "ai-agents",
     "agent-orchestration",
@@ -4660,7 +4687,6 @@
     "Query Optimization",
     "Databases",
     "Performance",
-    "infrastructure-as-code",
     "declarative",
     "OWASP",
     "Web Security",
@@ -5003,7 +5029,6 @@
     "URL",
     "AI Tools",
     "projects",
-    "terraform",
     "github",
     "matplotlib",
     "numpy",
@@ -5032,15 +5057,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 194,
-    "publishedPosts": 194,
+    "totalPosts": 195,
+    "publishedPosts": 195,
     "draftPosts": 0,
-    "featuredPosts": 194,
+    "featuredPosts": 195,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 647
+    "tagsCount": 649
   },
   "settings": {
     "postsPerPage": 12,
@@ -5051,5 +5076,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-28T10:01:51.754Z"
+  "generatedAt": "2026-12-29T10:01:42.813Z"
 }
