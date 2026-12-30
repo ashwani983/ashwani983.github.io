@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "digital-twins-in-2026-a-practical-guide-to-building-living-simulations-for-indus",
+      "title": "Digital Twins in 2026: A Practical Guide to Building Living Simulations for Industry",
+      "slug": "digital-twins-in-2026-a-practical-guide-to-building-living-simulations-for-indus",
+      "file": "others/2026-12-30-digital-twins-in-2026-a-practical-guide-to-building-living-simulations-for-indus.md",
+      "date": "2026-12-30",
+      "excerpt": "Learn how to build, connect, and operationalize digital twins in 2026. Covers data pipelines, AI integration, and real-world industrial use cases.",
+      "content": "blog.html?post=digital-twins-in-2026-a-practical-guide-to-building-living-simulations-for-indus",
+      "readTime": "8 min read",
+      "tags": [
+        "digital-twins",
+        "iot",
+        "industrial-ai",
+        "simulation",
+        "data-engineering",
+        "smart-factories"
+      ],
+      "category": "Others",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1960
+    },
+    {
       "id": "iac-drift-detection-reconciliation-2026",
       "title": "IaC Drift in 2026: Detecting and Reconciling Infrastructure Divergence",
       "slug": "iac-drift-detection-reconciliation-2026",
@@ -4406,6 +4429,12 @@
   ],
   "categories": [],
   "tags": [
+    "digital-twins",
+    "iot",
+    "industrial-ai",
+    "simulation",
+    "data-engineering",
+    "smart-factories",
     "iac-drift",
     "infrastructure-as-code",
     "gitops",
@@ -4469,7 +4498,6 @@
     "llm-advisors",
     "edge-computing",
     "k3s",
-    "iot",
     "voice-ai-testing",
     "speech-recognition",
     "test-automation",
@@ -4612,8 +4640,6 @@
     "frontend-testing",
     "ai-code-review",
     "pull-requests",
-    "digital-twins",
-    "simulation",
     "industry-4-0",
     "data-analytics",
     "virtual-replicas",
@@ -5057,15 +5083,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 195,
-    "publishedPosts": 195,
+    "totalPosts": 196,
+    "publishedPosts": 196,
     "draftPosts": 0,
-    "featuredPosts": 195,
+    "featuredPosts": 196,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 649
+    "tagsCount": 652
   },
   "settings": {
     "postsPerPage": 12,
@@ -5076,5 +5102,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-29T10:01:42.813Z"
+  "generatedAt": "2026-12-30T12:30:29.539Z"
 }
