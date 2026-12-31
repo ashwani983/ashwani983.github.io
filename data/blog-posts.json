@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "ai-code-generation-in-2026-developers-guide",
+      "title": "AI Code Generation in 2026: A Developer's Guide to Building, Reviewing, and Securing LLM-Assisted Software",
+      "slug": "ai-code-generation-in-2026-developers-guide",
+      "file": "developer/2026-12-31-ai-code-generation-in-2026-developers-guide.md",
+      "date": "2026-12-31",
+      "excerpt": "Learn how to effectively use AI code generation in 2026, covering best practices for prompt engineering, code review strategies, security pitfalls, and integration into modern CI/CD pipelines.",
+      "content": "blog.html?post=ai-code-generation-in-2026-developers-guide",
+      "readTime": "8 min read",
+      "tags": [
+        "ai-code-generation",
+        "developer-productivity",
+        "llm-integration",
+        "code-review",
+        "security",
+        "ci-cd"
+      ],
+      "category": "Developer",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1854
+    },
+    {
       "id": "digital-twins-in-2026-a-practical-guide-to-building-living-simulations-for-indus",
       "title": "Digital Twins in 2026: A Practical Guide to Building Living Simulations for Industry",
       "slug": "digital-twins-in-2026-a-practical-guide-to-building-living-simulations-for-indus",
@@ -4429,6 +4452,12 @@
   ],
   "categories": [],
   "tags": [
+    "ai-code-generation",
+    "developer-productivity",
+    "llm-integration",
+    "code-review",
+    "security",
+    "ci-cd",
     "digital-twins",
     "iot",
     "industrial-ai",
@@ -4549,7 +4578,6 @@
     "fuzzing",
     "llm",
     "vulnerability-discovery",
-    "developer-productivity",
     "dora-metrics",
     "space-framework",
     "ai-assisted-development",
@@ -4597,7 +4625,6 @@
     "spiking-neural-networks",
     "ephemeral-environments",
     "preview-environments",
-    "ci-cd",
     "mutation-testing",
     "test-quality",
     "code-coverage",
@@ -5003,7 +5030,6 @@
     "Data Structures",
     "Algorithms",
     "Cloud",
-    "security",
     "cybersecurity",
     "fundamentals",
     "cia-triad",
@@ -5083,15 +5109,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 196,
-    "publishedPosts": 196,
+    "totalPosts": 197,
+    "publishedPosts": 197,
     "draftPosts": 0,
-    "featuredPosts": 196,
+    "featuredPosts": 197,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 652
+    "tagsCount": 655
   },
   "settings": {
     "postsPerPage": 12,
@@ -5102,5 +5128,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-30T12:30:29.539Z"
+  "generatedAt": "2026-12-31T10:03:28.859Z"
 }
