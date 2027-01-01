@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "continuous-evaluation-pipelines-2027",
+      "title": "Continuous Evaluation Pipelines in 2027: Building CI/CD for AI Model Quality",
+      "slug": "continuous-evaluation-pipelines-2027",
+      "file": "tester/2027-01-01-continuous-evaluation-pipelines-2027.md",
+      "date": "2027-01-01",
+      "excerpt": "Discover how to implement continuous evaluation pipelines in 2027. Learn to integrate automated LLM evals into CI/CD, manage golden datasets, and gate deployments on quality metrics.",
+      "content": "blog.html?post=continuous-evaluation-pipelines-2027",
+      "readTime": "9 min read",
+      "tags": [
+        "ai-evals",
+        "ci-cd",
+        "llm-testing",
+        "mlops",
+        "quality-gates",
+        "automated-testing"
+      ],
+      "category": "Tester",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1774
+    },
+    {
       "id": "ai-code-generation-in-2026-developers-guide",
       "title": "AI Code Generation in 2026: A Developer's Guide to Building, Reviewing, and Securing LLM-Assisted Software",
       "slug": "ai-code-generation-in-2026-developers-guide",
@@ -4452,12 +4475,17 @@
   ],
   "categories": [],
   "tags": [
+    "ai-evals",
+    "ci-cd",
+    "llm-testing",
+    "mlops",
+    "quality-gates",
+    "automated-testing",
     "ai-code-generation",
     "developer-productivity",
     "llm-integration",
     "code-review",
     "security",
-    "ci-cd",
     "digital-twins",
     "iot",
     "industrial-ai",
@@ -4470,7 +4498,6 @@
     "terraform",
     "devops",
     "drift-detection",
-    "llm-testing",
     "hallucination-testing",
     "factuality",
     "qa",
@@ -4488,7 +4515,6 @@
     "renewable-energy",
     "edge-ai",
     "demand-response",
-    "mlops",
     "machine-learning",
     "kubernetes",
     "continuous-delivery",
@@ -5109,15 +5135,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 197,
-    "publishedPosts": 197,
+    "totalPosts": 198,
+    "publishedPosts": 198,
     "draftPosts": 0,
-    "featuredPosts": 197,
+    "featuredPosts": 198,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 655
+    "tagsCount": 658
   },
   "settings": {
     "postsPerPage": 12,
@@ -5128,5 +5154,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2026-12-31T10:03:28.859Z"
+  "generatedAt": "2027-01-01T10:03:27.655Z"
 }
