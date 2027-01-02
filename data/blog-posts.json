@@ -1,6 +1,29 @@
 {
   "posts": [
     {
+      "id": "chaos-engineering-cloud-native-resilience-2027",
+      "title": "Chaos Engineering in 2027: Stabilizing Cloud-Native Systems with Intentional Failure",
+      "slug": "chaos-engineering-cloud-native-resilience-2027",
+      "file": "devops/2027-01-02-chaos-engineering-cloud-native-resilience-2027.md",
+      "date": "2027-01-02",
+      "excerpt": "Master chaos engineering in 2027. Learn to implement game days, automate fault injection, and build resilient cloud-native systems.",
+      "content": "blog.html?post=chaos-engineering-cloud-native-resilience-2027",
+      "readTime": "8 min read",
+      "tags": [
+        "chaos-engineering",
+        "resilience",
+        "cloud-native",
+        "sre",
+        "fault-injection",
+        "devops"
+      ],
+      "category": "DevOps",
+      "image": null,
+      "published": true,
+      "source": "native",
+      "_wordCount": 1663
+    },
+    {
       "id": "continuous-evaluation-pipelines-2027",
       "title": "Continuous Evaluation Pipelines in 2027: Building CI/CD for AI Model Quality",
       "slug": "continuous-evaluation-pipelines-2027",
@@ -4475,6 +4498,12 @@
   ],
   "categories": [],
   "tags": [
+    "chaos-engineering",
+    "resilience",
+    "cloud-native",
+    "sre",
+    "fault-injection",
+    "devops",
     "ai-evals",
     "ci-cd",
     "llm-testing",
@@ -4496,7 +4525,6 @@
     "infrastructure-as-code",
     "gitops",
     "terraform",
-    "devops",
     "drift-detection",
     "hallucination-testing",
     "factuality",
@@ -4537,7 +4565,6 @@
     "llm-tracing",
     "opentelemetry",
     "genai",
-    "sre",
     "multi-agent-testing",
     "ai-agents",
     "agent-orchestration",
@@ -4677,8 +4704,6 @@
     "cryptography",
     "crypto-agility",
     "security-migration",
-    "chaos-engineering",
-    "resilience",
     "reliability",
     "testing",
     "Incident Management",
@@ -5135,15 +5160,15 @@
     "website"
   ],
   "stats": {
-    "totalPosts": 198,
-    "publishedPosts": 198,
+    "totalPosts": 199,
+    "publishedPosts": 199,
     "draftPosts": 0,
-    "featuredPosts": 198,
+    "featuredPosts": 199,
     "totalViews": 0,
     "totalLikes": 0,
     "totalComments": 0,
     "categoriesCount": 4,
-    "tagsCount": 658
+    "tagsCount": 660
   },
   "settings": {
     "postsPerPage": 12,
@@ -5154,5 +5179,5 @@
     "enableCategoryFiltering": true,
     "defaultSortOrder": "date-desc"
   },
-  "generatedAt": "2027-01-01T10:03:27.655Z"
+  "generatedAt": "2027-01-02T10:01:43.246Z"
 }
